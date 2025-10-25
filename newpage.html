@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Submission</title>
+  <style>
+    body {
+      font-family: Poppins, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f2f2f2;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 50px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    }
+
+    h1, h2 {
+      color: #1a73e8;
+      margin-bottom: 20px;
+    }
+
+    input, textarea {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      outline: none;
+    }
+
+    textarea {
+      height: 150px;
+      resize: none;
+    }
+
+    button {
+      background: #1a73e8;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0b5fd8;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Relaxxo Footware</h1>
+    <h2>Project Details</h2>
+
+    <form onsubmit="return goToPrank(event)">
+      <input type="text" id="projectTitle" placeholder="Enter Project Title" required><br>
+      <textarea id="abstract" maxlength="350" placeholder="Enter Abstract (max 350 words)" required></textarea><br>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <script>
+    function goToPrank(e) {
+      e.preventDefault();
+      window.location.href = "prank1.html"; // redirect to prank page
+      return false;
+    }
+  </script>
+</body>
+</html>

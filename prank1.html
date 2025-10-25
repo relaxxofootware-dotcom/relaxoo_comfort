@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Congratulations!</title>
+  <style>
+    body {
+      font-family: Poppins, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #f3f3f3, #d9e9ff);
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 80px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      color: #1a73e8;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 17px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .emoji {
+      font-size: 50px;
+      margin-top: 20px;
+    }
+
+    .btn {
+      margin-top: 30px;
+      background: #1a73e8;
+      color: white;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0b5fd8;
+      transform: scale(1.05);
+    }
+
+    /* Floating currency animation */
+    .currency {
+      position: absolute;
+      width: 40px;
+      opacity: 0.4;
+      animation: floatCurrency 10s linear infinite;
+    }
+
+    @keyframes floatCurrency {
+      from { transform: translateY(100vh) rotate(0deg); opacity: 0.5; }
+      to { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Floating rupee symbols -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Indian_Rupee_symbol.svg" class="currency" style="left:10%; animation-delay: 0s; animation-duration: 8s;">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Indian_Rupee_symbol.svg" class="currency" style="left:40%; animation-delay: 2s; animation-duration: 9s;">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Indian_Rupee_symbol.svg" class="currency" style="left:70%; animation-delay: 4s; animation-duration: 10s;">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Indian_Rupee_symbol.svg" class="currency" style="left:90%; animation-delay: 6s; animation-duration: 11s;">
+
+  <div class="container">
+    <h1>Relaxxo Footware</h1>
+    <h2>🎉 Congratulations Team! 🎉</h2>
+    <p>
+      Your project has been selected for collaboration and funding!  
+      You have been awarded <b>₹15,00,000</b> for testing and further research.  
+      Please confirm the details below.
+    </p>
+    <div class="emoji">💸💰</div>
+    <button class="btn" onclick="revealPrank()">View Confirmation</button>
+  </div>
+
+  <script>
+    function revealPrank() {
+      alert("PAVI KU 15LAKHS AH KUDUTHURU D ROSHAMMA 💸😂  mariyadhaya ok click paniru");
+      document.querySelector('.container').innerHTML = `
+        <h1>😜 PRANK SUCCESSFUL!</h1>
+        <p>NANGA unna fool panitomey 🤭<br><br>
+        Send this to your friends and watch them fall for it too 😂</p>
+        <button class="btn" onclick="window.location.href='index.html'">Back to Home</button>
+      `;
+    }
+  </script>
+</body>
+</html>
